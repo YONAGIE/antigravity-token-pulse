@@ -1,0 +1,18 @@
+{
+  "name": "token-pulse",
+  "displayName": "Token Pulse",
+  "version": "1.0.0",
+  "description": "Zero-patch, never-overwritten native Antigravity plugin & MCP App that incrementally appends daily token usage and visualizes model breakdown.",
+  "author": {
+    "name": "YONAGIE",
+    "url": "https://github.com/YONAGIE"
+  },
+  "homepage": "https://github.com/YONAGIE/antigravity-token-pulse",
+  "repository": "https://github.com/YONAGIE/antigravity-token-pulse",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open Token Pulse to view daily token distribution",
+    "How many tokens have I used today and in total?",
+    "Show my token consumption breakdown for the last 7 days"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "token-pulse": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/server/mcp-server.js",
+        "--data_dir=${PLUGIN_DATA}"
+      ]
+    }
+  }
+}
