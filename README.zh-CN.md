@@ -13,6 +13,14 @@
   <a href="./README.md">English</a> · <a href="./README.zh-CN.md">简体中文</a>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/preview-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/preview-light.png" />
+    <img src="./assets/preview-dark.png" alt="Token Pulse 界面预览" width="100%" />
+  </picture>
+</p>
+
 ---
 
 ## 为什么做 Token Pulse？

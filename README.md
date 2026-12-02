@@ -20,6 +20,14 @@
   <img alt="MCP App" src="https://img.shields.io/badge/MCP%20App-native-6c8cff.svg" />
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/preview-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/preview-light.png" />
+    <img src="./assets/preview-dark.png" alt="Token Pulse Dashboard Preview" width="100%" />
+  </picture>
+</p>
+
 ---
 
 ## Why Token Pulse?
